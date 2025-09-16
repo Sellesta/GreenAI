@@ -1,8 +1,8 @@
-# ClimateCanvas
+# GreenAI
 
-**ClimateCanvas** is an AI-powered, interactive storytelling platform designed to explore climate change data through dynamic visualizations, geospatial insights, and predictive analytics.
+**GreenAI** is an AI-powered, interactive storytelling platform designed to explore climate change data through dynamic visualizations, geospatial insights, and predictive analytics.
 
-By combining cutting-edge technologies like Hugging Face's NLP models, geospatial mapping, and machine learning, **ClimateCanvas** empowers users to uncover meaningful insights about temperature anomalies, CO₂ levels, and sea-level rise.
+By combining cutting-edge technologies like Hugging Face's NLP models, geospatial mapping, and machine learning, **GreenAI** empowers users to uncover meaningful insights about temperature anomalies, CO₂ levels, and sea-level rise.
 
 ---
 
